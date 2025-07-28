@@ -1,13 +1,10 @@
 # 🧭 Índice del Plan de Estudio
 
 ## 🏠 [Home](wiki)
-- [Introducción](wiki)
 
-## 📘 Guías
+## 📘 [Guías](Guias)
 
-- [Introducción](Guias)
-
-### 🐍 Python
+### 🐍 [Python](Python)
 
 - [Variables](Python-‐-Variables) 
 - [Operadores](Python---Operadores)
@@ -16,15 +13,14 @@
 - [Bucles](Python-‐-Bucles)
 - [Manejo de excepciones](Python-‐-Manejo-de-Excepciones)
 
-#### 🧠 Funciones
-- [Introducción](Python---Funciones)
-  - [Valores de retorno](Python-‐-Valores-de-retorno)
-  - [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
-  - [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
+#### 🧠 [Funciones](Python---Funciones)
+- [Valores de retorno](Python-‐-Valores-de-retorno)
+- [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
+- [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
 
 #### 📦 Módulos y Colecciones
 
-- [Módulos](Python---Modulo)
+##### [Módulos](Python---Modulo)
 
 ##### 📚 Colecciones
 - [Listas](Python-‐-Listas)
