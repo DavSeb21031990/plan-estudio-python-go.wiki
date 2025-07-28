@@ -1,6 +1,7 @@
 # 🧭 Índice del Plan de Estudio
 
-## Home
+## 🏠 [Home](wiki)
+- [Introducción](wiki)
 
 ## 📘 Guías
 
@@ -16,7 +17,7 @@
 - [Manejo de excepciones](Python-‐-Manejo-de-Excepciones)
 
 #### 🧠 Funciones
-- [Funciones](Python---Funciones)
+- [Introducción](Python---Funciones)
   - [Valores de retorno](Python-‐-Valores-de-retorno)
   - [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
   - [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
@@ -34,14 +35,10 @@
 - [Conjuntos](Python-‐-Conjuntos)
 - [Mejores prácticas (Diccionarios y Conjuntos)](Python-‐-Mejores-practicas-(Diccionarios-y-Conjuntos))
 
----
-
 ### 🧩 Avanzado
 
 - [Testing](Python-‐-Testing-‐-Pytest)
 - [Resolución de problemas complejos](Python-‐-Resolucion-de-problemas-complejos)
-
----
 
 ## 🧪 Ejercicios
 
