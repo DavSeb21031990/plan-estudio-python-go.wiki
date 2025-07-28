@@ -18,11 +18,9 @@
 - [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
 - [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
 
-#### 📦 Módulos y Colecciones
+#### 📦 [Módulos](Python---Modulo)
 
-- [Módulos](Python---Modulo)
-
-##### 📚 Colecciones
+#### 📚 Colecciones
 - [Listas](Python-‐-Listas)
 - [Tuplas](Python-‐-Tuplas)
 - [List Comprehensions](Python-‐-List-Comprehensions)
@@ -31,7 +29,7 @@
 - [Conjuntos](Python-‐-Conjuntos)
 - [Mejores prácticas (Diccionarios y Conjuntos)](Python-‐-Mejores-practicas-(Diccionarios-y-Conjuntos))
 
-### 🧩 Avanzado
+#### 🧩 Avanzado
 
 - [Testing](Python-‐-Testing-‐-Pytest)
 - [Resolución de problemas complejos](Python-‐-Resolucion-de-problemas-complejos)
