@@ -4,7 +4,7 @@ Imagina una variable como una **caja con una etiqueta**. Dentro de esa caja, pue
 Python es un lenguaje de **tipado dinámico y fuerte**. Esto significa dos cosas importantes con respecto a las variables:
 
 1. **Tipado Dinámico:** No necesitas decirle a Python qué tipo de dato vas a guardar en una variable (si será un número entero, un texto, etc.). Python lo averigua automáticamente cuando le asignas un valor.
-    ```
+    ```python
     nombre = "Juan"  # Python sabe que 'nombre' es un texto (string)
     cantidad = 10    # Python sabe que 'cantidad' es un número entero (integer)
     ```
