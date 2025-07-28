@@ -7,8 +7,8 @@ Esta sección contiene todas las guías temáticas organizadas por módulos y su
 ## 🐍 Python
 
 - [Variables](Python-‐-Variables) 
-- [Operadores](Operadores)
-- [Input-Output de Datos](Input-Output de Datos)
+- [Operadores](Python---Operadores)
+- [Input-Output de Datos](Python---Input-Output)
 - [Sentencias Condicionales](Sentencias Condicionales)
 - [Bucles](Bucles)
 - [Manejo de excepciones](Manejo de excepciones)
@@ -21,22 +21,22 @@ Esta sección contiene todas las guías temáticas organizadas por módulos y su
 
 ### 📦 Módulos y Colecciones
 
-- [Módulos](Módulos)
+- [Módulos](Python---Modulo)
 
 #### 📚 Colecciones
 - [Listas](Listas)
 - [Tuplas](Tuplas)
 - [List Comprehensions](List Comprehensions)
 - [Mejores prácticas (Listas, Tuplas)](Mejores prácticas (Listas, Tuplas))
-- [Diccionarios](Diccionarios)
-- [Conjuntos](Conjuntos)
+- [Diccionarios](Python-‐-Diccionarios)
+- [Conjuntos](Python-‐-Conjuntos)
 - [Mejores prácticas (Diccionarios y Conjuntos)](Mejores prácticas (Diccionarios y Conjuntos))
 
 ---
 
 ## 🧩 Avanzado
 
-- [Resolución de problemas complejos](Resolución de problemas complejos)
+- [Resolución de problemas complejos](Python-‐-Resolucion-de-problemas-complejos)
 
 ---
 
