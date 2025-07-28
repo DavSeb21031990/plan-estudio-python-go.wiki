@@ -33,8 +33,6 @@
 - 🧪 [Testing con Pytest](Python---Testing---Pytest)  
 - 🧠 [Resolución de problemas complejos](Python---Resolucion-de-problemas-complejos)  
 
----
-
 ## 🧪 [Ejercicios](Ejercicios)
 
 - 💡 [[Ejercicios básicos]]  
