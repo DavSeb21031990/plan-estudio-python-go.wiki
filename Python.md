@@ -9,33 +9,34 @@ Esta sección contiene todas las guías temáticas organizadas por módulos y su
 - [Variables](Python-‐-Variables) 
 - [Operadores](Python---Operadores)
 - [Input-Output de Datos](Python---Input-Output)
-- [Sentencias Condicionales](Sentencias Condicionales)
-- [Bucles](Bucles)
-- [Manejo de excepciones](Manejo de excepciones)
+- [Sentencias Condicionales](Python-‐-Estructuras-de-Control)
+- [Bucles](Python-‐-Bucles)
+- [Manejo de excepciones](Python-‐-Manejo-de-Excepciones)
 
 ### 🧠 Funciones
-- [Funciones](Plan de estudio/Desarrollo Python y Goland/Guías/Python/funciones/Funciones)
-  - [Valores de retorno](Valores de retorno)
-  - [Ámbito de variables (local vs global)](Ámbito de variables (local vs global))
-  - [Argumentos predeterminados](Argumentos predeterminados)
+- [Funciones](Python---Funciones)
+  - [Valores de retorno](Python-‐-Valores-de-retorno)
+  - [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
+  - [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
 
 ### 📦 Módulos y Colecciones
 
 - [Módulos](Python---Modulo)
 
 #### 📚 Colecciones
-- [Listas](Listas)
-- [Tuplas](Tuplas)
-- [List Comprehensions](List Comprehensions)
-- [Mejores prácticas (Listas, Tuplas)](Mejores prácticas (Listas, Tuplas))
+- [Listas](Python-‐-Listas)
+- [Tuplas](Python-‐-Tuplas)
+- [List Comprehensions](Python-‐-List-Comprehensions)
+- [Mejores prácticas (Listas, Tuplas)](Python-‐-Mejores-practicas-(Listas,-Tuplas))
 - [Diccionarios](Python-‐-Diccionarios)
 - [Conjuntos](Python-‐-Conjuntos)
-- [Mejores prácticas (Diccionarios y Conjuntos)](Mejores prácticas (Diccionarios y Conjuntos))
+- [Mejores prácticas (Diccionarios y Conjuntos)](Python-‐-Mejores-practicas-(Diccionarios-y-Conjuntos))
 
 ---
 
 ## 🧩 Avanzado
 
+- [Testing](Python-‐-Testing-‐-Pytest)
 - [Resolución de problemas complejos](Python-‐-Resolucion-de-problemas-complejos)
 
 ---
