@@ -1,47 +1,50 @@
 # 🧭 Índice del Plan de Estudio
 
-## 🏠 [Home](wiki)
+## 🏠 [Inicio](wiki)
 
 ## 📘 [Guías](Guias)
 
 ### 🐍 [Python](Python)
 
-- [Variables](Python-‐-Variables) 
-- [Operadores](Python---Operadores)
-- [Input-Output de Datos](Python---Input-Output)
-- [Sentencias Condicionales](Python-‐-Estructuras-de-Control)
-- [Bucles](Python-‐-Bucles)
-- [Manejo de excepciones](Python-‐-Manejo-de-Excepciones)
+- 🔤 [Variables](Python---Variables)  
+- ➕ [Operadores](Python---Operadores)  
+- 📥 [Entrada y salida de datos](Python---Input-Output)  
+- 🔀 [Condicionales](Python---Estructuras-de-Control)  
+- 🔁 [Bucles](Python---Bucles)  
+- ⚠️ [Manejo de excepciones](Python---Manejo-de-Excepciones)  
 
 #### 🧠 [Funciones](Python---Funciones)
-- [Valores de retorno](Python-‐-Valores-de-retorno)
-- [Ámbito de variables (local vs global)](Python-‐-Ambito-de-variables-(local-vs-global))
-- [Argumentos predeterminados](Python-‐-Argumentos-predeterminados)
+- 🔙 [Valores de retorno](Python---Valores-de-retorno)  
+- 🌐 [Ámbito de variables](Python---Ámbito-de-variables-(local-vs-global))  
+- 🧾 [Argumentos predeterminados](Python---Argumentos-predeterminados)  
 
 #### 📦 [Módulos](Python---Modulo)
 
 #### 📚 Colecciones
-- [Listas](Python-‐-Listas)
-- [Tuplas](Python-‐-Tuplas)
-- [List Comprehensions](Python-‐-List-Comprehensions)
-- [Mejores prácticas (Listas, Tuplas)](Python-‐-Mejores-practicas-(Listas,-Tuplas))
-- [Diccionarios](Python-‐-Diccionarios)
-- [Conjuntos](Python-‐-Conjuntos)
-- [Mejores prácticas (Diccionarios y Conjuntos)](Python-‐-Mejores-practicas-(Diccionarios-y-Conjuntos))
+- 📝 [Listas](Python---Listas)  
+- 🔢 [Tuplas](Python---Tuplas)  
+- 🔄 [List Comprehensions](Python---List-Comprehensions)  
+- ✅ [Mejores prácticas (Listas y Tuplas)](Python---Mejores-practicas-(Listas,-Tuplas))  
+- 🗂️ [Diccionarios](Python---Diccionarios)  
+- 🧮 [Conjuntos](Python---Conjuntos)  
+- ✅ [Mejores prácticas (Diccionarios y Conjuntos)](Python---Mejores-practicas-(Diccionarios-y-Conjuntos))  
 
 #### 🧩 Avanzado
+- 🧪 [Testing con Pytest](Python---Testing---Pytest)  
+- 🧠 [Resolución de problemas complejos](Python---Resolucion-de-problemas-complejos)  
 
-- [Testing](Python-‐-Testing-‐-Pytest)
-- [Resolución de problemas complejos](Python-‐-Resolucion-de-problemas-complejos)
+---
 
-## 🧪 Ejercicios
+## 🧪 [Ejercicios](Ejercicios)
 
-- [[Ejercicios básicos]]
-- [[Retos intermedios]]
-- [[Proyectos integradores]]
+- 💡 [[Ejercicios básicos]]  
+- 🔧 [[Retos intermedios]]  
+- 🏗️ [[Proyectos integradores]]  
 
-## 📂 Recursos
+---
 
-- [[Libros recomendados]]
-- [[Documentación oficial]]
-- [[Atajos de teclado]]
+## 📂 [Recursos](Recursos)
+
+- 📖 [[Libros recomendados]]  
+- 🌐 [[Documentación oficial]]  
+- ⌨️ [[Atajos de teclado]]  
