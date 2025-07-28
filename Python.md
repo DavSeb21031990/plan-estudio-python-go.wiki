@@ -6,7 +6,7 @@ Esta sección contiene todas las guías temáticas organizadas por módulos y su
 
 ## 🐍 Python
 
-- [Variables](Plan de estudio/Desarrollo Python y Goland/Guías/Python/Variables)
+- [Variables](Python-‐-Variables) 
 - [Operadores](Operadores)
 - [Input-Output de Datos](Input-Output de Datos)
 - [Sentencias Condicionales](Sentencias Condicionales)
