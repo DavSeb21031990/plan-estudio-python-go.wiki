@@ -20,7 +20,7 @@
 
 #### 📦 Módulos y Colecciones
 
-##### [Módulos](Python---Modulo)
+- [Módulos](Python---Modulo)
 
 ##### 📚 Colecciones
 - [Listas](Python-‐-Listas)
