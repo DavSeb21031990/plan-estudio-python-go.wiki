@@ -1,3 +1,20 @@
+## 📑 Índice
+
+- [Introducción](#introducción)
+- [Estructura de una clase vacía (pass)](#estructura-de-una-clase-vacía-pass)
+- [El Constructor `__init__`: Inicializando Objetos](#el-constructor-init-inicializando-objetos)
+- [Atributos: Características de Clases y Objetos](#atributos-características-de-clases-y-objetos)
+  - [Atributos de Instancia: Definición y Acceso](#atributos-de-instancia-definición-y-acceso)
+  - [Atributos de Clase: Definición, Acceso y Diferencias con los de Instancia](#atributos-de-clase-definición-acceso-y-diferencias-con-los-de-instancia)
+- [Métodos: Comportamiento de los Objetos](#métodos-comportamiento-de-los-objetos)
+  - [Métodos de Instancia: Definición y Llamada](#métodos-de-instancia-definición-y-llamada)
+  - [Métodos de Clase y Métodos Estáticos (Mención breve)](#métodos-de-clase-y-métodos-estáticos-mención-breve)
+- [Ejemplos Prácticos y Buenas Prácticas](#ejemplos-prácticos-y-buenas-prácticas)
+  - [Un ejemplo completo de una clase con atributos y métodos](#un-ejemplo-completo-de-una-clase-con-atributos-y-métodos)
+  - [Convenciones de Nomenclatura (PEP 8)](#convenciones-de-nomenclatura-pep-8)
+  - [Documentación con `Docstrings`](#documentación-con-docstrings)
+
+## Introducción
 La creación de una clase en Python es un proceso directo que comienza con una sintaxis específica. Para declarar una clase en Python, se utiliza la palabra clave class, seguida del nombre que se le asignará a la clase y dos puntos. La sintaxis básica se presenta de la siguiente manera:
 ```python
 class NombreDeLaClase:
