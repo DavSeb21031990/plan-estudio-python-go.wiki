@@ -29,6 +29,9 @@
 - 🧮 [Conjuntos](Python---Conjuntos)  
 - ✅ [Mejores prácticas (Diccionarios y Conjuntos)](Python---Mejores-practicas-(Diccionarios-y-Conjuntos))  
 
+#### 🔷 Programación Orientada Objetos (POO)
+- 🧱 [Introducción](Programación-Orientada-Objetos-(POO))
+
 #### 🧩 Avanzado
 - 🧪 [Testing con Pytest](Python---Testing---Pytest)  
 - 🧠 [Resolución de problemas complejos](Python---Resolucion-de-problemas-complejos)  
