@@ -69,17 +69,15 @@ skippy = Perro("Skippy", 12)  # Salida: Se ha creado un perro llamado Skippy de 
 
 En este caso, al crear `ozzy` y `skippy`, se proporcionan los valores para `nombre` y `edad` directamente en la llamada al constructor. El método `__init__` recibe estos valores y los asigna a los atributos `self.nombre` y `self.edad` de cada instancia, respectivamente. Además, es posible definir parámetros con valores por defecto en la firma de `__init__`, lo que permite crear objetos con configuraciones predefinidas si no se proporcionan valores explícitos durante la instanciación.
 
-4. Atributos: Características de Clases y Objetos
+---
+
+## Atributos: Características de Clases y Objetos
 Los atributos son las variables que almacenan el estado de una clase o de sus objetos. En Python, existen dos tipos principales de atributos: los atributos de instancia y los atributos de clase, cada uno con un propósito y un comportamiento distintos.
 
-4.1. Atributos de Instancia: Definición y Acceso
+### Atributos de Instancia: Definición y Acceso
 Los atributos de instancia son variables que pertenecen específicamente a una instancia particular de una clase. Esto significa que cada objeto creado a partir de la misma clase tendrá su propia copia de estos atributos, y los valores de estos atributos pueden ser únicos para cada objeto.
 
-La forma más común de definir atributos de instancia es dentro del método __init__ de la clase, utilizando la sintaxis self.nombre_atributo = valor. El uso de 
-
-self asegura que el atributo se asocie a la instancia específica que se está inicializando.
-
-Para acceder o modificar un atributo de instancia, se utiliza la notación de punto (.) sobre la instancia del objeto.
+La forma más común de definir atributos de instancia es dentro del método `__init__` de la clase, utilizando la sintaxis `self.nombre_atributo = valor`. El uso de `self` asegura que el atributo se asocie a la instancia específica que se está inicializando. Para acceder o modificar un atributo de instancia, se utiliza la notación de punto (.) sobre la instancia del objeto.
 
 ```python
 class Coche:
@@ -97,16 +95,12 @@ mi_coche.marca = "Nissan" # Modificación de un atributo de instancia
 print(mi_coche.marca)    # Salida: Nissan
 ```
 
-En este ejemplo, mi_coche y otro_coche son dos instancias distintas de la clase Coche, y cada una tiene sus propios valores para los atributos marca y modelo. La modificación de mi_coche.marca no afecta a otro_coche.marca.
+En este ejemplo, `mi_coche` y `otro_coche` son dos instancias distintas de la clase `Coche`, y cada una tiene sus propios valores para los atributos `marca` y `modelo`. La modificación de `mi_coche.marca` no afecta a `otro_coche.marca`.
 
-4.2. Atributos de Clase: Definición, Acceso y Diferencias con los de Instancia
-Los atributos de clase son variables que pertenecen a la clase misma, no a una instancia particular. Esto implica que son compartidos por 
+### Atributos de Clase: Definición, Acceso y Diferencias con los de Instancia
+Los atributos de clase son variables que pertenecen a la clase misma, no a una instancia particular. Esto implica que son compartidos por todas las instancias de esa clase. Los atributos de clase se definen directamente en el cuerpo de la clase, fuera de cualquier método.
 
-todas las instancias de esa clase. Los atributos de clase se definen directamente en el cuerpo de la clase, fuera de cualquier método.
-
-Se accede a los atributos de clase utilizando el nombre de la clase (por ejemplo, NombreClase.atributo_de_clase). También es posible acceder a ellos a través de una instancia (por ejemplo, 
-
-instancia.atributo_de_clase), pero su modificación a través de una instancia tiene un comportamiento particular y a menudo malinterpretado.
+Se accede a los atributos de clase utilizando el nombre de la clase (por ejemplo, `NombreClase.atributo_de_clase`). También es posible acceder a ellos a través de una instancia (por ejemplo, `instancia.atributo_de_clase`), pero su modificación a través de una instancia tiene un comportamiento particular y a menudo malinterpretado.
 
 ```python
 class Animal:
@@ -126,9 +120,7 @@ print(perro1.especie) # Salida: Vertebrado (el cambio afecta a todas las instanc
 print(perro2.especie) # Salida: Vertebrado
 ```
 
-Un aspecto sutil y a menudo confuso en Python es el comportamiento cuando se intenta modificar un atributo de clase a través de una instancia. Cuando se ejecuta una asignación como instancia.atributo_de_clase = nuevo_valor, Python no modifica el atributo de clase compartido. En su lugar, crea un nuevo atributo de instancia con el mismo nombre, específicamente para esa instancia, que "oculta" o "sombrea" el atributo de clase original para esa instancia particular. Las subsiguientes referencias a 
-
-instancia.atributo_de_clase recuperarán este nuevo atributo de instancia, mientras que otras instancias y la clase misma seguirán refiriéndose al atributo de clase original. Este comportamiento se debe al orden de búsqueda de atributos de Python: primero busca en la instancia, luego en la clase, y finalmente en las clases heredadas. Esta capacidad de "sombreado" es una característica potente pero que puede llevar a errores si no se comprende completamente. Destaca la importancia de la resolución del orden de los atributos y sugiere que los atributos de clase son más adecuados para constantes globales compartidas o valores por defecto, mientras que los atributos de instancia deben utilizarse para el estado único de cada objeto.
+Un aspecto sutil y a menudo confuso en Python es el comportamiento cuando se intenta modificar un atributo de clase a través de una instancia. Cuando se ejecuta una asignación como `instancia.atributo_de_clase = nuevo_valor`, Python no modifica el atributo de clase compartido. En su lugar, crea un nuevo atributo de instancia con el mismo nombre, específicamente para esa instancia, que "oculta" o "sombrea" el atributo de clase original para esa instancia particular. Las subsiguientes referencias a `instancia.atributo_de_clase` recuperarán este nuevo atributo de instancia, mientras que otras instancias y la clase misma seguirán refiriéndose al atributo de clase original. Este comportamiento se debe al orden de búsqueda de atributos de Python: primero busca en la instancia, luego en la clase, y finalmente en las clases heredadas. Esta capacidad de "sombreado" es una característica potente pero que puede llevar a errores si no se comprende completamente. Destaca la importancia de la resolución del orden de los atributos y sugiere que los atributos de clase son más adecuados para constantes globales compartidas o valores por defecto, mientras que los atributos de instancia deben utilizarse para el estado único de cada objeto.
 
 La siguiente tabla resume las diferencias clave entre los atributos de instancia y los atributos de clase:
 | **Criterio**    | **Atributos de Instancia**                                               | **Atributos de Clase**                                                                 |
@@ -139,15 +131,15 @@ La siguiente tabla resume las diferencias clave entre los atributos de instancia
 | **Modificación**| `objeto.atributo = valor` (crea un atributo de instancia que "sombrea") | `Clase.atributo = valor` (afecta a todas las instancias)                              |
 | **Uso Típico**  | Estado específico de un objeto (ej., nombre, edad)                       | Constantes compartidas, valores por defecto, contadores de instancias                 |
 
-5. Métodos: Comportamiento de los Objetos
+---
+
+## Métodos: Comportamiento de los Objetos
 Los métodos son las funciones que se definen dentro de una clase y que permiten a los objetos realizar acciones o manipular sus datos. Son esenciales para definir el comportamiento de los objetos.
 
-5.1. Métodos de Instancia: Definición y Llamada
-Los métodos de instancia son funciones que operan sobre los datos (atributos) de un objeto específico. Definen las acciones o el comportamiento que una instancia de una clase puede llevar a cabo. Al igual que el método 
+### Métodos de Instancia: Definición y Llamada
+Los métodos de instancia son funciones que operan sobre los datos (atributos) de un objeto específico. Definen las acciones o el comportamiento que una instancia de una clase puede llevar a cabo. Al igual que el método `__init__`, los métodos de instancia se definen utilizando la palabra clave `def` dentro de la clase, y su primer parámetro debe ser `self`, que hace referencia a la instancia del objeto sobre el que se está operando.
 
-__init__, los métodos de instancia se definen utilizando la palabra clave def dentro de la clase, y su primer parámetro debe ser self, que hace referencia a la instancia del objeto sobre el que se está operando.
-
-Para llamar a un método de instancia, se utiliza la notación de punto (.) sobre la instancia del objeto, seguida del nombre del método y paréntesis ().
+Para llamar a un método de instancia, se utiliza la notación de punto (`.`) sobre la instancia del objeto, seguida del nombre del método y paréntesis `()`.
 
 ```python
 class Perro:
@@ -166,22 +158,22 @@ ozzy.ladrar()               # Salida: ¡Guau guau!
 ozzy.obtener_informacion()  # Salida: Ozzy tiene 2 año(s).
 ```
 
-Los métodos de instancia no solo acceden a los atributos de la instancia, sino que también pueden modificarlos. Por ejemplo, un método 
+Los métodos de instancia no solo acceden a los atributos de la instancia, sino que también pueden modificarlos. Por ejemplo, un método `birthday()` podría incrementar la edad de un perro, encapsulando la lógica de envejecimiento dentro de la clase.
 
-birthday() podría incrementar la edad de un perro, encapsulando la lógica de envejecimiento dentro de la clase.
+Los métodos de instancia son el mecanismo principal para la encapsulación en Python. Al definir el comportamiento directamente dentro de la clase, los métodos aseguran que el estado interno (atributos) de un objeto se manipule de manera controlada y predecible. Esto se alinea con el "Principio de Responsabilidad Única", donde una clase es responsable de gestionar sus propios datos y de proporcionar los métodos necesarios para interactuar con ellos. En lugar de modificar directamente un atributo como `ozzy.edad = 3`, un método como `ozzy.celebrar_cumpleanos()` encapsula la lógica para aumentar la edad, lo que hace que la interfaz del objeto sea más limpia y menos propensa a errores. Esto también facilita la integridad de los datos al centralizar cómo se modifican. Esta interacción controlada a través de métodos es fundamental para construir sistemas orientados a objetos robustos y mantenibles, ya que promueve la modularidad, reduce el acoplamiento entre componentes y simplifica la depuración y extensión del código, dado que los cambios en la lógica interna se localizan dentro de la clase.
 
-Los métodos de instancia son el mecanismo principal para la encapsulación en Python. Al definir el comportamiento directamente dentro de la clase, los métodos aseguran que el estado interno (atributos) de un objeto se manipule de manera controlada y predecible. Esto se alinea con el "Principio de Responsabilidad Única", donde una clase es responsable de gestionar sus propios datos y de proporcionar los métodos necesarios para interactuar con ellos. En lugar de modificar directamente un atributo como ozzy.edad = 3, un método como ozzy.celebrar_cumpleanos() encapsula la lógica para aumentar la edad, lo que hace que la interfaz del objeto sea más limpia y menos propensa a errores. Esto también facilita la integridad de los datos al centralizar cómo se modifican. Esta interacción controlada a través de métodos es fundamental para construir sistemas orientados a objetos robustos y mantenibles, ya que promueve la modularidad, reduce el acoplamiento entre componentes y simplifica la depuración y extensión del código, dado que los cambios en la lógica interna se localizan dentro de la clase.
-
-5.2. Métodos de Clase y Métodos Estáticos (Mención breve)
+### Métodos de Clase y Métodos Estáticos (Mención breve)
 Además de los métodos de instancia, Python también soporta otros tipos de métodos que tienen propósitos diferentes: los métodos de clase y los métodos estáticos.
 
-Métodos de Clase: Se definen utilizando el decorador @classmethod y reciben la propia clase (cls) como primer argumento, en lugar de la instancia (self). Operan sobre los atributos de clase y son útiles para operaciones que afectan a la clase en su conjunto o para proporcionar constructores alternativos que crean instancias de maneras diferentes.
+**Métodos de Clase:** Se definen utilizando el decorador `@classmethod` y reciben la propia clase (`cls`) como primer argumento, en lugar de la instancia (`self`). Operan sobre los atributos de clase y son útiles para operaciones que afectan a la clase en su conjunto o para proporcionar constructores alternativos que crean instancias de maneras diferentes.
 
-Métodos Estáticos: Se definen utilizando el decorador @staticmethod y no reciben ni self ni cls como primer argumento. Son esencialmente funciones utilitarias que están lógicamente relacionadas con la clase pero no necesitan acceder al estado de la instancia ni al estado de la clase.
+**Métodos Estáticos:** Se definen utilizando el decorador @staticmethod y no reciben ni self ni cls como primer argumento. Son esencialmente funciones utilitarias que están lógicamente relacionadas con la clase pero no necesitan acceder al estado de la instancia ni al estado de la clase.
 
 Si bien los métodos de instancia son el foco principal para definir el comportamiento de los objetos individuales, comprender la existencia y el propósito de los métodos de clase y estáticos es importante para un diseño de clases más avanzado y flexible.
 
-6. Ejemplos Prácticos y Buenas Prácticas
+---
+
+## Ejemplos Prácticos y Buenas Prácticas
 La aplicación de los conceptos de clases, atributos y métodos se clarifica a través de ejemplos prácticos y la adhesión a las buenas prácticas de codificación.
 
 6.1. Un ejemplo completo de una clase con atributos y métodos
