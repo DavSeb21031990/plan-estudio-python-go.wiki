@@ -31,10 +31,12 @@
 
 #### 🔷 Programación Orientada Objetos (POO)
 - 🧱 [Introducción](Programación-Orientada-Objetos-(POO))
+- 📦 [Clase y Objetos](Clases-y-Objetos)
 
 #### 🧩 Avanzado
 - 🧪 [Testing con Pytest](Python---Testing---Pytest)  
 - 🧠 [Resolución de problemas complejos](Python---Resolucion-de-problemas-complejos)  
+- 💻 [Ambientes Virtuales](Entornos-Virtuales)
 
 ## 🧪 [Ejercicios](Ejercicios)
 
