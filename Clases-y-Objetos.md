@@ -176,8 +176,8 @@ Si bien los métodos de instancia son el foco principal para definir el comporta
 ## Ejemplos Prácticos y Buenas Prácticas
 La aplicación de los conceptos de clases, atributos y métodos se clarifica a través de ejemplos prácticos y la adhesión a las buenas prácticas de codificación.
 
-6.1. Un ejemplo completo de una clase con atributos y métodos
-Para consolidar los conceptos discutidos, se presenta un ejemplo completo de una clase Libro que integra un constructor __init__, atributos de instancia, un atributo de clase, métodos de instancia y el método especial __str__ para una representación legible del objeto. Además, se incluyen docstrings para documentar el código.
+### Un ejemplo completo de una clase con atributos y métodos
+Para consolidar los conceptos discutidos, se presenta un ejemplo completo de una clase Libro que integra un constructor `__init__`, atributos de instancia, un atributo de clase, métodos de instancia y el método especial `__str__` para una representación legible del objeto. Además, se incluyen `docstrings` para documentar el código.
 
 ```python
 class Libro:
@@ -250,24 +250,14 @@ print(f"Nuevo tipo de material de Libro 2 (después de modificar la clase): {lib
 
 ```
 
-6.2. Convenciones de Nomenclatura (PEP 8)
-Seguir las convenciones de nomenclatura establecidas en PEP 8 (Python Enhancement Proposal 8) es crucial para escribir código Python que sea legible, mantenible y fácil de colaborar. PEP 8 es la guía de estilo oficial para el código Python y su observancia es una práctica recomendada para todos los desarrolladores.
-
+### Convenciones de Nomenclatura (PEP 8)
 Las directrices clave de nomenclatura para clases y sus miembros incluyen:
 
-Clases: Los nombres de clase deben utilizar CamelCase (también conocido como PascalCase), donde cada palabra comienza con una letra mayúscula y no se utilizan guiones bajos. Ejemplos: 
+- **Clases:** Los nombres de clase deben utilizar CamelCase (también conocido como PascalCase), donde cada palabra comienza con una letra mayúscula y no se utilizan guiones bajos. Ejemplos: `MiClase`, `Persona`, `Rectangle`.
 
-MiClase, Persona, Rectangle.
+- **Métodos y Atributos (variables):** Los nombres de métodos y atributos deben utilizar snake_case, que consiste en palabras en minúsculas separadas por guiones bajos. Ejemplos: `mi_metodo`, `nombre_atributo`, `anio_publicacion`.
 
-Métodos y Atributos (variables): Los nombres de métodos y atributos deben utilizar snake_case, que consiste en palabras en minúsculas separadas por guiones bajos. Ejemplos: 
-
-mi_metodo, nombre_atributo, anio_publicacion.
-
-Variables "privadas": Aunque Python no impone una privacidad estricta en los atributos (todos los atributos son accesibles desde fuera de la clase), la convención es utilizar un guion bajo inicial (_) para indicar que un atributo o método está destinado para uso interno de la clase. Un doble guion bajo inicial (
-
-__) se utiliza para el "name mangling", lo que hace que el acceso directo desde fuera de la clase sea más difícil, aunque no imposible, al modificar el nombre del atributo internamente.
-
-La verdadera utilidad de PEP 8 va más allá de la mera legibilidad para un individuo. Funciona como un lenguaje estandarizado para la comunidad de desarrolladores de Python. Cuando todos los programadores siguen las mismas convenciones, se reduce significativamente la carga cognitiva al leer código desconocido, ya sea de un colega, una biblioteca de código abierto o incluso el propio código escrito meses atrás. Esta consistencia es un facilitador crítico para la colaboración en equipo y el mantenimiento del software a largo plazo. Minimiza los malentendidos y acelera la incorporación de nuevos miembros al equipo. Adherirse a guías de estilo como PEP 8 eleva el código de simples scripts funcionales a artefactos de software profesionales y mantenibles, fomentando un ecosistema de desarrollo más eficiente y menos propenso a errores.
+- **Variables "privadas":** Aunque Python no impone una privacidad estricta en los atributos (todos los atributos son accesibles desde fuera de la clase), la convención es utilizar un guion bajo inicial (`_`) para indicar que un atributo o método está destinado para uso interno de la clase. Un doble guion bajo inicial (`__`) se utiliza para el "name mangling", lo que hace que el acceso directo desde fuera de la clase sea más difícil, aunque no imposible, al modificar el nombre del atributo internamente.
 
 La siguiente tabla resume las convenciones de nomenclatura de PEP 8 para elementos comunes de clases:
 
@@ -279,21 +269,14 @@ La siguiente tabla resume las convenciones de nomenclatura de PEP 8 para element
 | Atributo de Clase        | snake_case                    | tipo_material       |
 | Constante (global)       | UPPER_CASE_SNAKE_CASE         | MAX_VALOR           |
 
-6.3. Documentación con Docstrings
-Los docstrings son cadenas de texto especiales en Python que se utilizan para documentar módulos, funciones, clases y métodos. A diferencia de los comentarios de línea (
+### Documentación con `Docstrings`
+Los `docstrings` son cadenas de texto especiales en Python que se utilizan para documentar módulos, funciones, clases y métodos. A diferencia de los comentarios de línea (`#`), los docstrings no son ignorados por el intérprete; en su lugar, se almacenan como metadatos y son accesibles en tiempo de ejecución a través de la función `help()` o el atributo especial `__doc__` de un objeto.
 
-#), los docstrings no son ignorados por el intérprete; en su lugar, se almacenan como metadatos y son accesibles en tiempo de ejecución a través de la función help() o el atributo especial __doc__ de un objeto.
-
-Los docstrings se colocan inmediatamente después de la línea de definición de la clase o método, y se encierran en triples comillas, ya sean dobles ("""Docstring""") o simples ('''Docstring''').
+Los `docstrings` se colocan inmediatamente después de la línea de definición de la clase o método, y se encierran en triples comillas, ya sean dobles `"""Docstring"""` o simples `'''Docstring'''`.
 
 Según PEP 257, la guía de estilo para docstrings, el contenido debe ser conciso y descriptivo:
-
-Para clases, el docstring debe resumir su comportamiento general y, si es aplicable, listar los métodos públicos y las variables de instancia.
-
-Para métodos (incluido __init__), el docstring debe resumir su comportamiento, documentar sus argumentos, valores de retorno, efectos secundarios y cualquier excepción que pueda generar.
-
-Para docstrings más largos, se recomienda una línea de resumen seguida de una línea en blanco y luego los detalles adicionales.
+- Para clases, el docstring debe resumir su comportamiento general y, si es aplicable, listar los métodos públicos y las variables de instancia.
+- Para métodos (incluido `__init_`_), el docstring debe resumir su comportamiento, documentar sus argumentos, valores de retorno, efectos secundarios y cualquier excepción que pueda generar.
+- Para docstrings más largos, se recomienda una línea de resumen seguida de una línea en blanco y luego los detalles adicionales.
 
 El ejemplo de la clase Libro en la sección 6.1 ilustra la implementación de docstrings tanto para la clase como para sus métodos.
-
-Los docstrings actúan como un contrato implícito para los usuarios del código, ya sean otros desarrolladores o el propio autor en el futuro. Definen las entradas esperadas, las salidas y el comportamiento de una clase o método sin requerir que el usuario profundice en los detalles de implementación. Además, su accesibilidad en tiempo de ejecución a través del atributo __doc__ o la función help() los transforma de comentarios pasivos en una herramienta activa de introspección. Esto significa que los desarrolladores pueden consultar programáticamente la documentación de objetos y funciones durante la ejecución del programa, lo cual es invaluable para entornos de desarrollo interactivos (como Jupyter notebooks), la generación automática de documentación y la construcción de APIs autodocumentadas. Este doble papel de documentación y herramienta de introspección hace que los docstrings sean una parte indispensable del ecosistema de Python, fomentando la capacidad de descubrimiento, la usabilidad y la mantenibilidad de las bases de código más allá de los simples comentarios en línea.
