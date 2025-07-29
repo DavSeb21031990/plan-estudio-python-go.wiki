@@ -2,7 +2,7 @@
 
 - [Introducción](#introducción)
 - [Estructura de una clase vacía (pass)](#estructura-de-una-clase-vacía-pass)
-- [El Constructor `__init__`: Inicializando Objetos](#el-constructor-init-inicializando-objetos)
+- [El Constructor `__init__`: Inicializando Objetos](#el-constructor-init-inicializando-objetos-1)
 - [Atributos: Características de Clases y Objetos](#atributos-características-de-clases-y-objetos)
   - [Atributos de Instancia: Definición y Acceso](#atributos-de-instancia-definición-y-acceso)
   - [Atributos de Clase: Definición, Acceso y Diferencias con los de Instancia](#atributos-de-clase-definición-acceso-y-diferencias-con-los-de-instancia)
