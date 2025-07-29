@@ -1,8 +1,10 @@
 La Programación Orientada a Objetos (POO) es un paradigma de programación, es decir, una forma de estructurar y organizar tu código. En lugar de ver tu programa como una secuencia de instrucciones lógicas que manipulan datos, la POO lo ve como una colección de objetos que interactúan entre sí.
 
 Imagina que estás construyendo una casa. Con un enfoque tradicional, podrías tener instrucciones para "poner ladrillo", "cortar madera", "mezclar cemento". Con POO, piensas en los "ladrillos", las "ventanas", las "puertas" y los "albañiles" como entidades, cada una con sus propias características y habilidades, que se unen para formar la casa.
+
 ---
-Clase vs. Objeto
+
+## Clase vs. Objeto
 La distinción entre clase y objeto es fundamental en la POO:
 
 Clase: El Plano o Molde
@@ -22,8 +24,11 @@ Siguiendo el ejemplo, un objeto sería la casa real que se construye a partir de
 Puedes entrar, vivir y tocar un objeto.
 
 En resumen: La clase es la definición lógica de un tipo de entidad, mientras que el objeto es una ocurrencia física y particular de esa entidad en tu programa.
+
 ---
-Atributos y Métodos
+
+## Atributos y Métodos
+
 Los objetos, creados a partir de clases, tienen dos componentes principales:
 
 Atributos (Propiedades o Características)
@@ -41,8 +46,11 @@ Los métodos son las funciones que pertenecen a un objeto. Representan las accio
 Para la clase Casa, los métodos podrían ser abrir_puerta(), encender_luces(), pintar_fachada(nuevo_color).
 
 Cuando llamas a un método, este opera sobre los atributos del propio objeto. Por ejemplo, mi_casa.pintar_fachada("verde") cambiaría el atributo color_fachada solo de mi_casa, no de otras casas.
+
 ---
-¿Por qué POO?
+
+## ¿Por qué POO?
+
 La POO ayuda a los desarrolladores a:
 
 Organizar el código: Agrupa datos y funciones relacionadas en una sola unidad (la clase/objeto).
