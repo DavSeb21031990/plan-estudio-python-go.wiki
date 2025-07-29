@@ -1,6 +1,6 @@
 Los entornos virtuales en Python son espacios aislados que te permiten gestionar las dependencias (bibliotecas y módulos) y la configuración de tus proyectos de forma independiente. Funcionan como "contenedores" o "instalaciones" separadas de Python, cada una con sus propios paquetes, sin afectar la instalación global de Python en tu sistema.
 
-¿Por qué son necesarios?
+## ¿Por qué son necesarios?
 
 Evitar conflictos de dependencias: Diferentes proyectos pueden requerir versiones distintas de la misma biblioteca. Sin entornos virtuales, instalar una versión para un proyecto podría romper otro. Los entornos virtuales resuelven esto al permitir que cada proyecto tenga su propia versión de las librerías.
 
@@ -12,21 +12,21 @@ Limpieza del sistema: Evitan la acumulación de paquetes innecesarios en la inst
 
 Gestión de versiones de Python: Permiten utilizar diferentes versiones de Python para distintos proyectos si es necesario.
 
-¿Cómo funcionan?
+## ¿Cómo funcionan?
 
 Cuando creas un entorno virtual, se genera un directorio que contiene una copia aislada del intérprete de Python, pip (el gestor de paquetes de Python) y carpetas para instalar las bibliotecas. Al "activar" un entorno virtual, tu terminal o línea de comandos se configura para usar el Python y los paquetes de ese entorno específico, ignorando la instalación global.
 
-Herramientas comunes para entornos virtuales:
+## Herramientas comunes para entornos virtuales:
 
-venv: Es el módulo recomendado y viene incluido en la biblioteca estándar de Python desde la versión 3.3. Es una opción ligera y suficiente para la mayoría de los usuarios.
+- `venv`: Es el módulo recomendado y viene incluido en la biblioteca estándar de Python desde la versión 3.3. Es una opción ligera y suficiente para la mayoría de los usuarios.
 
-virtualenv: Una herramienta externa más antigua que funciona con Python 2 y 3, ofreciendo algunas características adicionales.
+- `virtualenv`: Una herramienta externa más antigua que funciona con Python 2 y 3, ofreciendo algunas características adicionales.
 
-conda: Un sistema de gestión de paquetes y entornos que va más allá de Python, muy útil especialmente en ciencia de datos.
+- `conda`: Un sistema de gestión de paquetes y entornos que va más allá de Python, muy útil especialmente en ciencia de datos.
 
-pipenv: Combina pip y virtualenv en una sola herramienta con gestión de dependencias mejorada.
+- `pipenv`: Combina `pip` y `virtualenv` en una sola herramienta con gestión de dependencias mejorada.
 
-poetry: Una herramienta moderna para la gestión de dependencias y empaquetado.
+- `poetry`: Una herramienta moderna para la gestión de dependencias y empaquetado.
 
 En resumen, los entornos virtuales son una práctica fundamental en el desarrollo con Python para mantener tus proyectos organizados, evitar conflictos y asegurar la reproducibilidad.
 
