@@ -41,3 +41,7 @@ python -m venv .<name>-venv
 ```python
 source .<name>-venv/bin/activate
 ```
+- Desactivar un entorno virtual
+```python
+deactivate
+```
