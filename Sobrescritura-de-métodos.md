@@ -1,6 +1,6 @@
 La sobreescritura de métodos (conocida también como method overriding o redefinición de métodos) es un concepto fundamental en la Programación Orientada a Objetos que se manifiesta cuando una subclase proporciona su propia implementación para un método que ya ha sido definido en su superclase. El propósito primordial de esta técnica es permitir que la clase hija adapte o personalice el comportamiento heredado para satisfacer sus necesidades específicas, sin modificar la implementación original de la clase base.   
 
-## Reglas y la Anotación @Override en Python
+## Reglas y la Anotación `@Override` en Python
 En Python, la sobreescritura de métodos es más directa que en otros lenguajes. Simplemente se redefine el método en la subclase con el mismo nombre y firma (parámetros). Python no requiere una anotación explícita como `@Override` (que es común en Java) para indicar la sobreescritura, ya que es implícita. Sin embargo, es una buena práctica de documentación y legibilidad.   
 
 Las reglas clave para la sobreescritura en Python son:
@@ -9,7 +9,7 @@ Las reglas clave para la sobreescritura en Python son:
 
 - **No hay restricciones de static o final:** Python no tiene las palabras clave `static` o `final` para métodos en el mismo sentido que `Java` o `C++`. Todos los métodos pueden ser sobrescritos por defecto, a menos que se utilicen mecanismos más avanzados como `metaclases` o `decoradores` para restringir este comportamiento.
 
-## Uso de super() para Extender el Comportamiento
+## Uso de `super()` para Extender el Comportamiento
 La función `super()` se utiliza dentro de un método sobrescrito en la subclase para invocar el método original de la superclase. Esta práctica es particularmente útil cuando se desea añadir funcionalidad adicional en la subclase, pero al mismo tiempo se quiere preservar o extender el comportamiento original del método de la superclase. Permite una combinación de la lógica heredada con la lógica especializada de la subclase, creando un comportamiento que es una extensión del original.   
 
 ## Vinculación Dinámica (Runtime Polymorphism)
@@ -45,17 +45,17 @@ if __name__ == "__main__":
     mi_vehiculo.arrancar() # Salida: El vehículo está arrancando.
     mi_coche.arrancar()    # Salida: El coche está arrancando. (Método sobrescrito)
 ```
-En este caso, cuando se llama a arrancar() en un objeto Coche, se ejecuta la implementación específica de Coche, no la genérica de Vehiculo.   
+En este caso, cuando se llama a `arrancar()` en un objeto Coche, se ejecuta la implementación específica de Coche, no la genérica de `Vehiculo`.   
 
-Ejemplo con super() (Python): Extender el comportamiento de arrancar().
+Ejemplo con `super()` (Python): Extender el comportamiento de `arrancar()`.
 ```python
 # Superclase (misma que antes)
-class Vehiculo:
+class Vehículo:
     def arrancar(self):
         print("El vehículo está arrancando.")
 
 # Subclase
-class Coche(Vehiculo):
+class Coche(Vehículo):
     def arrancar(self):
         super().arrancar() # Llama al método arrancar() de la superclase Vehiculo
         print("El coche está listo para arrancar y salir a la carretera.")
@@ -68,9 +68,9 @@ if __name__ == "__main__":
     # El vehículo está arrancando.
     # El coche está listo para arrancar y salir a la carretera.
 ```
-Aquí, super().arrancar() asegura que la lógica de inicialización del Vehiculo se ejecute antes de que el Coche añada su propia lógica especializada.   
+Aquí, `super().arrancar()` asegura que la lógica de inicialización del Vehiculo se ejecute antes de que el Coche añada su propia lógica especializada.   
 
-Ejemplo con Animal.hacer_sonido() (Python):
+Ejemplo con `Animal.hacer_sonido()` (Python):
 ```python
 # Superclase
 class Animal:
@@ -122,4 +122,4 @@ if __name__ == "__main__":
     # metodo_generico = MetodoPago()
     # print(metodo_generico.procesar_pago(50))
 ```
-En este ejemplo, NotImplementedError se utiliza para indicar que procesar_pago en MetodoPago es un método que debe ser implementado por las subclases, similar a un método abstracto en otros lenguajes.   
+En este ejemplo, `NotImplementedError` se utiliza para indicar que procesar_pago en MetodoPago es un método que debe ser implementado por las subclases, similar a un método abstracto en otros lenguajes.   
