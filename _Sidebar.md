@@ -35,7 +35,7 @@
 - 🧬 [Herencia](Herencia)
 - ✍️ [Sobreescritura de métodos](Sobrescritura-de-métodos)
 - 🔀 [Polimorfismo](Polmorfismo)
-- 🧩 [Composición sobre herencia](Composición-sobre-herencia:-La-relación-"Tiene-Un")
+- 🧩 [Composición sobre herencia](Composición-sobre-herencia)
 
 #### 🧩 Avanzado
 - 🧪 [Testing con Pytest](Python---Testing---Pytest)  
