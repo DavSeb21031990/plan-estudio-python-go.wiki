@@ -32,6 +32,10 @@
 #### 🔷 Programación Orientada Objetos (POO)
 - 🧱 [Introducción](Programación-Orientada-Objetos-(POO))
 - 📦 [Clase y Objetos](Clases-y-Objetos)
+- 🧬 [Herencia](Herencia)
+- ✍️ [Sobreescritura de métodos](Sobrescritura-de-métodos)
+- 🔀 [Polimorfismo](Polmorfismo)
+- 🧩 [Composición sobre herencia](Composición-sobre-herencia:-La-relación-"Tiene-Un")
 
 #### 🧩 Avanzado
 - 🧪 [Testing con Pytest](Python---Testing---Pytest)  
