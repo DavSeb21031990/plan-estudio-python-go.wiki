@@ -15,17 +15,17 @@ Esta es una práctica fundamental para el desarrollo profesional de Python. Muev
 
 - **`requirements.txt`:** Un archivo ampliamente utilizado para listar las dependencias directas del proyecto.
 
- - **Mejores Prácticas:** Se deben fijar las versiones exactas de los paquetes (por ejemplo, `paquete==1.0.0`) para la reproducibilidad, mantenerlo actualizado y usar comentarios para mayor claridad.   
+  - **Mejores Prácticas:** Se deben fijar las versiones exactas de los paquetes (por ejemplo, `paquete==1.0.0`) para la reproducibilidad, mantenerlo actualizado y usar comentarios para mayor claridad.   
 
- - **Limitación:** Principalmente lista las dependencias directas y no gestiona inherentemente las dependencias transitivas ni resuelve conflictos automáticamente.
+  - **Limitación:** Principalmente lista las dependencias directas y no gestiona inherentemente las dependencias transitivas ni resuelve conflictos automáticamente.
 
 - **Herramientas Modernas (`Pipenv`, `Poetry`):** Ofrecen características mejoradas para la gestión de dependencias.   
 
- - **`Pipenv`:** Combina la funcionalidad de `pip` y `virtualenv`, utilizando `Pipfile` y `Pipfile.lock`.   
+  - **`Pipenv`:** Combina la funcionalidad de `pip` y `virtualenv`, utilizando `Pipfile` y `Pipfile.lock`.   
 
- - **`Poetry`:** Se centra en la gestión de dependencias y el empaquetado, utilizando `pyproject.toml` y `poetry.lock`.   
+  - **`Poetry`:** Se centra en la gestión de dependencias y el empaquetado, utilizando `pyproject.toml` y `poetry.lock`.   
 
- - **Beneficios:** Entornos virtuales automáticos, archivos de bloqueo para compilaciones reproducibles, resolución de dependencias mejorada y empaquetado simplificado.   
+  - **Beneficios:** Entornos virtuales automáticos, archivos de bloqueo para compilaciones reproducibles, resolución de dependencias mejorada y empaquetado simplificado.   
 
 El cambio de `requirements.txt` a herramientas modernas como `Poetry` y `Pipenv` significa una evolución hacia una gestión de dependencias más robusta, declarativa y reproducible, abordando las complejidades de las dependencias transitivas y la consistencia del entorno. La limitación de `requirements.txt` es que no maneja eficazmente las dependencias transitivas (dependencias de sus dependencias) ni garantiza una reproducibilidad exacta en diferentes momentos o entornos de instalación. Por ejemplo, si `paqueteA` depende de `subpaqueteX>=1.0` y `paqueteB` depende de `subpaqueteX<2.0`, `requirements.txt` podría no detectar esto hasta el tiempo de ejecución. Las herramientas modernas introducen "archivos de bloqueo" (`Pipfile.lock`, `poetry.lock`) que registran las versiones exactas de todas las dependencias directas y transitivas que se instalaron correctamente. Esto garantiza que `pip install` (o `pipenv install`, `poetry install`) siempre resultará en el mismo gráfico de dependencias, independientemente de cuándo o dónde se ejecute. También proporcionan algoritmos de resolución de dependencias más sofisticados. Esta evolución es fundamental para el desarrollo de software profesional, especialmente en pipelines de CI/CD y entornos de equipo. Pasa de una simple lista de requisitos a un gráfico de dependencias completamente especificado y reproducible, reduciendo significativamente los problemas de "funciona en mi máquina" y mejorando la fiabilidad de las implementaciones.
 
