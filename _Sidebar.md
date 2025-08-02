@@ -18,9 +18,13 @@
 - 🌐 [Ámbito de variables](Python---Ámbito-de-variables-(local-vs-global))  
 - 🧾 [Argumentos predeterminados](Python---Argumentos-predeterminados)  
 
-#### 📦 [Módulos](Python---Modulo)
-- 📁 [Paquetes]()
-- 🔁 [Importaciones]()
+#### 🗂️ Organización de código
+- 📦 [Módulos](Módulos)
+- 📁 [Paquetes](Paquetes)
+- 🔁 [Importaciones](Importaciones)
+- ✅ [Mejores Prácticas para la estructura](Mejores-Prácticas-para-la-Estructura)
+- 📚 [Dominando la gestión de dependencias](Dominando la Gestión de Dependencias de Python)
+- 🔁 [Importaciones Circulares: Diagnóstico y Prevención](Resolución-de-Importaciones-Cíclicas)
 
 #### 📚 Colecciones
 - 📝 [Listas](Python---Listas)  
