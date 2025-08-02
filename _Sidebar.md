@@ -23,7 +23,7 @@
 - 📁 [Paquetes](Paquetes)
 - 🔁 [Importaciones](Importaciones)
 - ✅ [Mejores Prácticas para la estructura](Mejores-Prácticas-para-la-Estructura)
-- 📚 [Dominando la gestión de dependencias](Dominando la Gestión de Dependencias de Python)
+- 📚 [Dominando la gestión de dependencias](Dominando-la-Gestión-de-Dependencias)
 - 🔁 [Importaciones Circulares: Diagnóstico y Prevención](Resolución-de-Importaciones-Cíclicas)
 
 #### 📚 Colecciones
