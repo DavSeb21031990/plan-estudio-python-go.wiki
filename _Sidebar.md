@@ -19,6 +19,8 @@
 - 🧾 [Argumentos predeterminados](Python---Argumentos-predeterminados)  
 
 #### 📦 [Módulos](Python---Modulo)
+- 📁 [Paquetes]()
+- 🔁 [Importaciones]()
 
 #### 📚 Colecciones
 - 📝 [Listas](Python---Listas)  
