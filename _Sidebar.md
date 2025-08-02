@@ -44,15 +44,11 @@
 - 🧩 [Composición sobre herencia](Composición-sobre-herencia)
 
 #### 🧩 Avanzado
-- 🧪 [Testing con Pytest](Python---Testing---Pytest)  
 - 🧠 [Resolución de problemas complejos](Python---Resolucion-de-problemas-complejos)  
 - 💻 [Ambientes Virtuales](Entornos-Virtuales)
 
-## 🧪 [Ejercicios](Ejercicios)
-
-- 💡 [[Ejercicios básicos]]  
-- 🔧 [[Retos intermedios]]  
-- 🏗️ [[Proyectos integradores]]  
+#### 🧪 Testing
+- 📋 [Introducción](Python---Testing---Pytest)
 
 ---
 
